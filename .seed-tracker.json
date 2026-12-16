@@ -26,8 +26,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
       "lastSolvedAt": "2026-12-16T09:15:46.571Z"
+    },
+    "Q0.3": {
+      "questionId": "Q0.3",
+      "title": "Print Percent Symbols",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.3-print-percent-symbols",
+      "lastSolvedAt": "2026-12-16T09:17:40.287Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T09:15:46.571Z"
+  "lastSynced": "2026-12-16T09:17:40.287Z"
 }
