@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:34:46.917Z",
+  "lastSynced": "2026-12-18T09:47:21.325Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -202,6 +202,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:34:46.917Z"
+    },
+    "Q0.8": {
+      "questionId": "Q0.8",
+      "title": "Read and Print Message",
+      "slug": "basic-level-0-datatypes-8",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T09:47:21.325Z"
     }
   },
   "projects": []
