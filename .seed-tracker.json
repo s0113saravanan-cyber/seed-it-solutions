@@ -143,8 +143,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
       "lastSolvedAt": "2026-12-18T08:23:44.499Z"
+    },
+    "Q0.20": {
+      "questionId": "Q0.20",
+      "title": "Print Newline Escape Literal",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
+      "lastSolvedAt": "2026-12-18T08:23:52.017Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T08:23:44.499Z"
+  "lastSynced": "2026-12-18T08:23:52.017Z"
 }
