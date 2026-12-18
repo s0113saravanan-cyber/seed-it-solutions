@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": "2.0.0",
+  "lastSynced": "2026-12-18T09:34:46.917Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -182,8 +183,26 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
       "lastSolvedAt": "2026-12-18T08:24:14.519Z"
+    },
+    "Q0.7": {
+      "questionId": "Q0.7",
+      "title": "Print Float with 3 Decimals",
+      "slug": "basic-level-0-datatypes-7",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.7-print-float-with-3-decimals",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T09:34:46.917Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-18T08:24:20.980Z"
+  "projects": []
 }
