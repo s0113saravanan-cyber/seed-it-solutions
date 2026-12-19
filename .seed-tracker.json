@@ -331,9 +331,9 @@
       "folderPath": "Problems/Level-1/General/Q0.43-student-pass-or-fail-status",
       "lastSolvedAt": "2026-12-18T14:33:40.696Z"
     },
-    "Q0.56": {
-      "questionId": "Q0.56",
-      "title": "Sum of Factorials from 1 to N",
+    "Q0.59": {
+      "questionId": "Q0.59",
+      "title": "Check Power of Two",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -341,10 +341,10 @@
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n",
-      "lastSolvedAt": "2026-12-19T12:49:48.545Z"
+      "folderPath": "Problems/Level-1/General/Q0.59-check-power-of-two",
+      "lastSolvedAt": "2026-12-19T12:49:49.904Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T12:49:48.545Z"
+  "lastSynced": "2026-12-19T12:49:49.905Z"
 }
