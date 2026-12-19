@@ -356,8 +356,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n",
       "lastSolvedAt": "2026-12-19T12:50:05.917Z"
+    },
+    "Q0.11": {
+      "questionId": "Q0.11",
+      "title": "Sum of Two Integers",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.11-sum-of-two-integers",
+      "lastSolvedAt": "2026-12-19T12:59:20.977Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T12:50:05.917Z"
+  "lastSynced": "2026-12-19T12:59:20.977Z"
 }
