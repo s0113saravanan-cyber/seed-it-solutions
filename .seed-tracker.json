@@ -1,5 +1,6 @@
 {
   "version": "2.0.0",
+  "lastSynced": "2026-12-20T08:56:11.634Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -369,8 +370,26 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.11-sum-of-two-integers",
       "lastSolvedAt": "2026-12-19T12:59:20.977Z"
+    },
+    "Q0.12": {
+      "questionId": "Q0.12",
+      "title": "Product of Two Integers",
+      "slug": "basic-level-0-datatypes-12",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.12-product-of-two-integers",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-20T08:56:11.634Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-19T12:59:20.977Z"
+  "projects": []
 }
