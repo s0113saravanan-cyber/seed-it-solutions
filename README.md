@@ -4,23 +4,24 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-32%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-12-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-20-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-33%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-20-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 32 | General, Math |
+| **Level 1** | 33 | General, Math |
 
 ### Languages Breakdown
 
 - **PYTHON**: 24 solutions
-- **PYTHON3**: 8 solutions
+- **PYTHON3**: 9 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-20 | [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) |
 | 2026-12-20 | [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) |
 | 2026-12-20 | [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) |
 | 2026-12-20 | [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) |
@@ -45,12 +46,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) |
 | 2026-12-18 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
 | 2026-12-18 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
-| 2026-12-18 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (32 Problems)</b></summary>
+<summary><b>Level 1 (33 Problems)</b></summary>
 
 #### General (20)
 
@@ -75,7 +75,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.56 - Sum of Factorials from 1 to N](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) — `Easy` (python)
 - [Q0.59 - Check Power of Two](./Problems/Level-1/General/Q0.59-check-power-of-two) — `Easy` (python)
 
-#### Math (12)
+#### Math (13)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
 - [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (python)
@@ -89,6 +89,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) — `Beginner` (python3)
 - [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) — `Beginner` (python3)
 - [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) — `Beginner` (python3)
+- [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) — `Beginner` (python3)
 
 </details>
 
