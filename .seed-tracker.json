@@ -638,8 +638,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
       "lastSolvedAt": "2026-12-25T16:50:57.741Z"
+    },
+    "Q0.177": {
+      "questionId": "Q0.177",
+      "title": "Print First and Last Digits of a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
+      "lastSolvedAt": "2026-12-25T16:51:04.126Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T16:50:57.741Z"
+  "lastSynced": "2026-12-25T16:51:04.126Z"
 }
