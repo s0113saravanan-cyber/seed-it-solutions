@@ -4,17 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-45%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-15-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-30-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-47%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-15-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-32-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 34 solutions
+- **PYTHON**: 36 solutions
 - **CODE**: 11 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-28 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
+| 2026-12-28 | [Q0.271 - Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) |
 | 2026-12-25 | [Q0.177 - Print First and Last Digits of a Number](./Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number) |
 | 2026-12-25 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.181-check-palindrome-number) |
 | 2026-12-25 | [Q0.183 - Swap Halves of Phone Number](./Problems/Level-1/General/Q0.183-swap-halves-of-phone-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.183-swap-halves-of-phone-number) |
@@ -38,13 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-19 | [Q0.59 - Check Power of Two](./Problems/Level-1/General/Q0.59-check-power-of-two) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.59-check-power-of-two) |
 | 2026-12-18 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) |
 | 2026-12-18 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) |
-| 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
-| 2026-12-18 | [Q0.46 - Classify Character Type](./Problems/Level-1/General/Q0.46-classify-character-type) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.46-classify-character-type) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (45 Problems)</b></summary>
+<summary><b>Level 1 (47 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
@@ -91,6 +91,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.181 — Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) `Easy` · python
 - [Q0.183 — Swap Halves of Phone Number](./Problems/Level-1/General/Q0.183-swap-halves-of-phone-number) `Easy` · python
 - [Q0.269 — Most Frequent Character in String](./Problems/Level-1/General/Q0.269-most-frequent-character-in-string) `Easy` · python
+- [Q0.271 — Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) `Easy` · python
+- [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
 
 </details>
 
