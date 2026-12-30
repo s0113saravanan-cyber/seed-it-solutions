@@ -716,8 +716,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.321-valid-anagram",
       "lastSolvedAt": "2026-12-30T15:36:55.752Z"
+    },
+    "Q0.323": {
+      "questionId": "Q0.323",
+      "title": "Top K Frequent Elements",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.323-top-k-frequent-elements",
+      "lastSolvedAt": "2026-12-30T15:37:13.472Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-30T15:36:55.752Z"
+  "lastSynced": "2026-12-30T15:37:13.472Z"
 }
